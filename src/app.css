@@ -1,1 +1,44 @@
-@import "tailwindcss";
+@import 'tailwindcss';
+@import '@fontsource-variable/inter';
+@import '@fontsource-variable/space-grotesk';
+
+@theme {
+	--font-sans: 'Inter Variable', system-ui, sans-serif;
+	--font-display: 'Space Grotesk Variable', 'Inter Variable', sans-serif;
+
+	/* lousa: ardósia esverdeada + giz */
+	--color-board: #16211e;
+	--color-panel: #1c2925;
+	--color-raised: #24342f;
+	--color-line: #2f413b;
+	--color-chalk: #ece9df;
+	--color-muted: #98a8a1;
+	--color-faint: #6b7d76;
+	--color-giz: #f3d35b;
+}
+
+@layer base {
+	html,
+	body {
+		background: var(--color-board);
+		color: var(--color-chalk);
+		font-family: var(--font-sans);
+		-webkit-font-smoothing: antialiased;
+	}
+	:focus-visible {
+		outline: 2px solid var(--color-giz);
+		outline-offset: 2px;
+	}
+	* {
+		scrollbar-width: thin;
+		scrollbar-color: var(--color-line) transparent;
+	}
+	@media (prefers-reduced-motion: reduce) {
+		*,
+		*::before,
+		*::after {
+			transition-duration: 0ms !important;
+			animation-duration: 0ms !important;
+		}
+	}
+}

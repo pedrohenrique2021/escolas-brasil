@@ -1,39 +1,60 @@
 # Escolas Brasil
 
-> ⚠️ **Work in progress — early alpha.** Expect bugs, incomplete data, and breaking changes.
-
-Interactive geospatial dashboard mapping public schools across 
-all Brazilian municipalities, built with SvelteKit and Leaflet.js.
+Mapa interativo das escolas de todos os municípios do Brasil, com dados do INEP.
+Navegue do país inteiro até cada escola: Brasil → estado → município → escola.
 
 ![screenshot](static/data/screenshot.png)
 
-## Status
+## O que dá pra fazer
 
-This project is in early development. Current known limitations:
-- Not all states have complete school data
-- Mobile layout not yet optimized
-- Search and filter features still being refined
-- Display bugs still occurring
+- Mapa coroplético do Brasil por estado e, ao entrar num estado, por município
+- Colorir o mapa por rede de ensino (municipal, estadual, federal, privada)
+- Buscar qualquer um dos 5.570 municípios (atalho `/`)
+- Ver as escolas de um município como pontos no mapa, coloridos por rede, com as paralisadas vazadas
+- Filtrar a lista por rede, nome, bairro ou só escolas em funcionamento
+- Compartilhar o link de um estado ou município (`/#/SP/3550308`)
+- Layout responsivo: no celular, o painel vira uma folha inferior
 
-## Features (so far)
+## Stack
 
-- Interactive choropleth map — municipalities colored by number of schools
-- State selector with sorting (A–Z, most/least schools)
-- Municipality search with real-time filtering
-- Detail panel with school data per municipality
+SvelteKit · Svelte 5 (runes) · TypeScript · MapLibre GL · Tailwind CSS v4 · Python + mapshaper para os dados
 
-## Tech Stack
+O mapa base é o estilo `dark` do [OpenFreeMap](https://openfreemap.org), gratuito e sem chave de API.
+Se ele ficar fora do ar, o mapa continua mostrando os dados sobre um fundo liso.
 
-SvelteKit · Svelte 5 (runes) · TypeScript · Leaflet.js · GeoJSON · Tailwind CSS
-
-## Running locally
+## Rodando localmente
 
 ```bash
 npm install
 npm run dev
 ```
 
-## Data source
+## Dados
 
-Public school data from INEP — Instituto Nacional de Estudos 
-e Pesquisas Educacionais Anísio Teixeira.
+Os arquivos em `static/data/v2/` são gerados a partir do CSV do INEP e da malha municipal:
+
+```bash
+npm install          # instala o mapshaper, usado para simplificar a geometria
+cd scripts
+python data.py
+```
+
+| Arquivo | Conteúdo |
+| --- | --- |
+| `resumo.json` | totais do Brasil e de cada UF, por rede |
+| `estados.json` | contorno dos 27 estados (~130 KB) |
+| `uf/<Estado>.json` | municípios do estado com contagens (até ~500 KB) |
+| `escolas/<id>.json` | escolas de um município, carregadas só ao abrir o município |
+| `busca.json` | índice de todos os municípios para a busca |
+
+As entradas ficam em `scripts/raw-data/` (`escolas.csv` e `geojson/`), fora de `static/`, para não irem para o deploy.
+
+### Limitações conhecidas
+
+- A malha municipal é anterior a 2013: Mojuí dos Campos (PA), Balneário Rincão e Pescaria Brava (SC),
+  Pinto Bandeira (RS), Paraíso das Águas (MS) e Nazária (PI) não têm contorno próprio (117 escolas ficam de fora).
+- Cerca de 25% das escolas não têm coordenadas no cadastro; elas aparecem na lista, mas não no mapa.
+
+## Fonte
+
+Cadastro de escolas do INEP — Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira.
