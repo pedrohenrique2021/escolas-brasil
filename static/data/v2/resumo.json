@@ -1,0 +1,365 @@
+{
+ "brasil": {
+  "total": 212269,
+  "dep": {
+   "Municipal": 127066,
+   "Estadual": 33035,
+   "Federal": 724,
+   "Privada": 51444
+  },
+  "paralisadas": 31311
+ },
+ "ufs": {
+  "AC": {
+   "slug": "Acre",
+   "nome": "Acre",
+   "municipios": 22,
+   "total": 1654,
+   "dep": {
+    "Municipal": 933,
+    "Estadual": 668,
+    "Federal": 7,
+    "Privada": 46
+   },
+   "paralisadas": 131
+  },
+  "AL": {
+   "slug": "Alagoas",
+   "nome": "Alagoas",
+   "municipios": 102,
+   "total": 3405,
+   "dep": {
+    "Municipal": 2468,
+    "Estadual": 325,
+    "Federal": 17,
+    "Privada": 595
+   },
+   "paralisadas": 468
+  },
+  "AP": {
+   "slug": "Amapa",
+   "nome": "Amapá",
+   "municipios": 16,
+   "total": 948,
+   "dep": {
+    "Municipal": 436,
+    "Estadual": 402,
+    "Federal": 6,
+    "Privada": 104
+   },
+   "paralisadas": 71
+  },
+  "AM": {
+   "slug": "Amazonas",
+   "nome": "Amazonas",
+   "municipios": 62,
+   "total": 6115,
+   "dep": {
+    "Municipal": 4886,
+    "Estadual": 785,
+    "Federal": 18,
+    "Privada": 426
+   },
+   "paralisadas": 573
+  },
+  "BA": {
+   "slug": "Bahia",
+   "nome": "Bahia",
+   "municipios": 417,
+   "total": 19370,
+   "dep": {
+    "Municipal": 14893,
+    "Estadual": 1140,
+    "Federal": 37,
+    "Privada": 3300
+   },
+   "paralisadas": 3276
+  },
+  "CE": {
+   "slug": "Ceara",
+   "nome": "Ceará",
+   "municipios": 184,
+   "total": 10020,
+   "dep": {
+    "Municipal": 6842,
+    "Estadual": 779,
+    "Federal": 35,
+    "Privada": 2364
+   },
+   "paralisadas": 2301
+  },
+  "DF": {
+   "slug": "DistritoFederal",
+   "nome": "Distrito Federal",
+   "municipios": 1,
+   "total": 1341,
+   "dep": {
+    "Municipal": 0,
+    "Estadual": 710,
+    "Federal": 11,
+    "Privada": 620
+   },
+   "paralisadas": 16
+  },
+  "ES": {
+   "slug": "EspiritoSanto",
+   "nome": "Espírito Santo",
+   "municipios": 78,
+   "total": 3840,
+   "dep": {
+    "Municipal": 2579,
+    "Estadual": 558,
+    "Federal": 23,
+    "Privada": 680
+   },
+   "paralisadas": 776
+  },
+  "GO": {
+   "slug": "Goias",
+   "nome": "Goiás",
+   "municipios": 246,
+   "total": 4962,
+   "dep": {
+    "Municipal": 2618,
+    "Estadual": 992,
+    "Federal": 27,
+    "Privada": 1325
+   },
+   "paralisadas": 216
+  },
+  "MA": {
+   "slug": "Maranhao",
+   "nome": "Maranhão",
+   "municipios": 217,
+   "total": 13314,
+   "dep": {
+    "Municipal": 10559,
+    "Estadual": 1314,
+    "Federal": 31,
+    "Privada": 1410
+   },
+   "paralisadas": 1957
+  },
+  "MT": {
+   "slug": "MatoGrosso",
+   "nome": "Mato Grosso",
+   "municipios": 141,
+   "total": 3177,
+   "dep": {
+    "Municipal": 1804,
+    "Estadual": 823,
+    "Federal": 19,
+    "Privada": 531
+   },
+   "paralisadas": 455
+  },
+  "MS": {
+   "slug": "MatoGrossoDoSul",
+   "nome": "Mato Grosso do Sul",
+   "municipios": 78,
+   "total": 1922,
+   "dep": {
+    "Municipal": 1014,
+    "Estadual": 362,
+    "Federal": 11,
+    "Privada": 535
+   },
+   "paralisadas": 85
+  },
+  "MG": {
+   "slug": "MinasGerais",
+   "nome": "Minas Gerais",
+   "municipios": 853,
+   "total": 23579,
+   "dep": {
+    "Municipal": 12776,
+    "Estadual": 4212,
+    "Federal": 81,
+    "Privada": 6510
+   },
+   "paralisadas": 7736
+  },
+  "PA": {
+   "slug": "Para",
+   "nome": "Pará",
+   "municipios": 143,
+   "total": 11732,
+   "dep": {
+    "Municipal": 9605,
+    "Estadual": 1107,
+    "Federal": 23,
+    "Privada": 997
+   },
+   "paralisadas": 1201
+  },
+  "PB": {
+   "slug": "Paraiba",
+   "nome": "Paraíba",
+   "municipios": 223,
+   "total": 5239,
+   "dep": {
+    "Municipal": 3594,
+    "Estadual": 657,
+    "Federal": 26,
+    "Privada": 962
+   },
+   "paralisadas": 586
+  },
+  "PR": {
+   "slug": "Parana",
+   "nome": "Paraná",
+   "municipios": 399,
+   "total": 9910,
+   "dep": {
+    "Municipal": 5417,
+    "Estadual": 2119,
+    "Federal": 30,
+    "Privada": 2344
+   },
+   "paralisadas": 337
+  },
+  "PE": {
+   "slug": "Pernambuco",
+   "nome": "Pernambuco",
+   "municipios": 185,
+   "total": 9822,
+   "dep": {
+    "Municipal": 5657,
+    "Estadual": 1085,
+    "Federal": 26,
+    "Privada": 3054
+   },
+   "paralisadas": 1809
+  },
+  "PI": {
+   "slug": "Piaui",
+   "nome": "Piauí",
+   "municipios": 223,
+   "total": 5408,
+   "dep": {
+    "Municipal": 4137,
+    "Estadual": 746,
+    "Federal": 23,
+    "Privada": 502
+   },
+   "paralisadas": 1242
+  },
+  "RJ": {
+   "slug": "RioDeJaneiro",
+   "nome": "Rio de Janeiro",
+   "municipios": 92,
+   "total": 13029,
+   "dep": {
+    "Municipal": 6356,
+    "Estadual": 1453,
+    "Federal": 68,
+    "Privada": 5152
+   },
+   "paralisadas": 1268
+  },
+  "RN": {
+   "slug": "RioGrandeDoNorte",
+   "nome": "Rio Grande do Norte",
+   "municipios": 167,
+   "total": 4758,
+   "dep": {
+    "Municipal": 2870,
+    "Estadual": 761,
+    "Federal": 30,
+    "Privada": 1097
+   },
+   "paralisadas": 1296
+  },
+  "RS": {
+   "slug": "RioGrandeDoSul",
+   "nome": "Rio Grande do Sul",
+   "municipios": 496,
+   "total": 11092,
+   "dep": {
+    "Municipal": 5606,
+    "Estadual": 2477,
+    "Federal": 50,
+    "Privada": 2959
+   },
+   "paralisadas": 1096
+  },
+  "RO": {
+   "slug": "Rondonia",
+   "nome": "Rondônia",
+   "municipios": 52,
+   "total": 1375,
+   "dep": {
+    "Municipal": 740,
+    "Estadual": 416,
+    "Federal": 10,
+    "Privada": 209
+   },
+   "paralisadas": 132
+  },
+  "RR": {
+   "slug": "Roraima",
+   "nome": "Roraima",
+   "municipios": 15,
+   "total": 956,
+   "dep": {
+    "Municipal": 493,
+    "Estadual": 404,
+    "Federal": 7,
+    "Privada": 52
+   },
+   "paralisadas": 45
+  },
+  "SC": {
+   "slug": "SantaCatarina",
+   "nome": "Santa Catarina",
+   "municipios": 293,
+   "total": 7345,
+   "dep": {
+    "Municipal": 4211,
+    "Estadual": 1365,
+    "Federal": 39,
+    "Privada": 1730
+   },
+   "paralisadas": 661
+  },
+  "SP": {
+   "slug": "SaoPaulo",
+   "nome": "São Paulo",
+   "municipios": 645,
+   "total": 33357,
+   "dep": {
+    "Municipal": 13859,
+    "Estadual": 6495,
+    "Federal": 47,
+    "Privada": 12956
+   },
+   "paralisadas": 2611
+  },
+  "SE": {
+   "slug": "Sergipe",
+   "nome": "Sergipe",
+   "municipios": 75,
+   "total": 2417,
+   "dep": {
+    "Municipal": 1423,
+    "Estadual": 321,
+    "Federal": 11,
+    "Privada": 662
+   },
+   "paralisadas": 372
+  },
+  "TO": {
+   "slug": "Tocantins",
+   "nome": "Tocantins",
+   "municipios": 139,
+   "total": 2182,
+   "dep": {
+    "Municipal": 1290,
+    "Estadual": 559,
+    "Federal": 11,
+    "Privada": 322
+   },
+   "paralisadas": 594
+  }
+ }
+}
